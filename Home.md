@@ -63,7 +63,7 @@
 
 # 그라운드 룰
 
-[이전 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)(https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0) 
+[이전 그라운드 룰](https://github.com/boostcampwm-2024/web03-CorinEE/wiki/%F0%9F%93%91-%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0
 
 아래는 **이전 그라운드 룰**을 기반으로 **코어 타임을 13:00~18:00**으로 변경하고, 코딩테스트/CS 스터디 참여에 대한 규칙을 재정리한 내용입니다.
 
