@@ -10,6 +10,13 @@
     - 초당 1000번의 요청에도 응답시간 1초이내로 구현
     - 인프라와 관련되어 배포하는 과정에서 시간 및 파일 사이즈 축소 및 오토밸런싱 구현
     - 화면 qa 테스트를 통한 에러 수정
+# 학습자료
+
+[테스트 시나리오](https://docs.google.com/spreadsheets/d/1K_AV-zJWKhUIBxHs92WnTzckEtmP_De4VHK48_nHYr4/edit?gid=496550308#gid=496550308)
+<br>
+[2주차 백엔드 업무 정리](https://conscious-chill-1ee.notion.site/2-17b3b8b7e1a08050ae0ad6ce39b293a2?pvs=4)
+<br>
+[워커스레드, 클러스터 학습 정리](https://conscious-chill-1ee.notion.site/17d3b8b7e1a08030bf39efe9fd2ef5e9?pvs=4)
 
 # 계획
 
