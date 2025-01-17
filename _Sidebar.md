@@ -3,3 +3,5 @@
 - [2주차 백엔드 업무 정리](https://conscious-chill-1ee.notion.site/2-17b3b8b7e1a08050ae0ad6ce39b293a2?pvs=4)
 
 - [워커스레드, 클러스터 학습 정리](https://conscious-chill-1ee.notion.site/17d3b8b7e1a08030bf39efe9fd2ef5e9?pvs=4)
+
+- [ErrorBoundary 학습 정리](https://github.com/boostcampwm-2024/refactor-web03-CorinEE/wiki/ErrorBoundary-%ED%95%99%EC%8A%B5-%EC%A0%95%EB%A6%AC)
