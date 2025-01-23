@@ -2,6 +2,9 @@
 
 - 기존 인원들이 기존 프로젝트 리팩토링
 
+[노션 링크](https://conscious-chill-1ee.notion.site/CorinEE-46d438f9c98747db9593ce2b575e6c48?pvs=4)
+하단에 리팩토링 페이지 있습니다~
+
 # 리팩토링 목표
 
 - 기존의 프로젝트의 완성도를 높이기 위한 작업
