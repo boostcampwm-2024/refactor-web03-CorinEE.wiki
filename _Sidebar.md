@@ -1,5 +1,5 @@
 # 보고서
-
+- [리팩토링 최종 보고서](https://github.com/boostcampwm-2024/refactor-web03-CorinEE/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EC%B5%9C%EC%A2%85-%EB%B3%B4%EA%B3%A0%EC%84%9C)
 # 개발일지
 - [테스트 시나리오](https://docs.google.com/spreadsheets/d/1K_AV-zJWKhUIBxHs92WnTzckEtmP_De4VHK48_nHYr4/edit?gid=496550308#gid=496550308)
 
